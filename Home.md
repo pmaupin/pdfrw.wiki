@@ -5,11 +5,11 @@ pdfrw can read and write PDF files, and can also be used to read in PDFs which c
 
 For more information:
 
-  * The [ExampleTools] show how to use pdfrw both with and without [reportlab](http://www.reportlab.org/).
-  * Browse the library [SourceFiles].
-  * Read about the internal [ObjectModel].
-  * The [SupportedFeatures] page describes pdfrw capabilities.
-  * Look at [OtherLibraries] and tools for PDFs.
+  * The [[ExampleTools]] show how to use pdfrw both with and without [reportlab](http://www.reportlab.org/).
+  * Browse the library [[SourceFiles]].
+  * Read about the internal [[ObjectModel]].
+  * The [[SupportedFeatures]] page describes pdfrw capabilities.
+  * Look at [[OtherLibraries]] and tools for PDFs.
 
 Will be cleaning up and addressing issues and releasing 0.2 soon...
 
